@@ -1,0 +1,71 @@
+{
+  "username": "eturner01",
+  "name": "Bond, James",
+  "classes": [
+    "COMP2123",
+    "INFO1111",
+    "INFO1911",
+    "STAT2011"
+  ],
+  "availability": [
+    {
+      "day": "Mon",
+      "start": "12:30",
+      "end": "14:00"
+    },
+    {
+      "day": "Mon",
+      "start": "14:00",
+      "end": "15:30"
+    },
+    {
+      "day": "Tue",
+      "start": "10:00",
+      "end": "11:30"
+    },
+    {
+      "day": "Tue",
+      "start": "12:00",
+      "end": "13:30"
+    },
+    {
+      "day": "Tue",
+      "start": "15:30",
+      "end": "17:00"
+    },
+    {
+      "day": "Wed",
+      "start": "10:30",
+      "end": "12:30"
+    },
+    {
+      "day": "Wed",
+      "start": "15:30",
+      "end": "17:30"
+    },
+    {
+      "day": "Thu",
+      "start": "09:30",
+      "end": "10:30"
+    },
+    {
+      "day": "Thu",
+      "start": "12:00",
+      "end": "13:00"
+    },
+    {
+      "day": "Fri",
+      "start": "12:00",
+      "end": "13:00"
+    },
+    {
+      "day": "Fri",
+      "start": "14:00",
+      "end": "15:00"
+    }
+  ],
+  "dob": "15/08/1993",
+  "address": "43 Maple St, Sydney NSW 2109",
+  "created_at": "15:20 - 24/02/2026",
+  "last_login": null
+}

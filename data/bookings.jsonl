@@ -1,0 +1,6 @@
+{"class_name": "INFO1111", "participants": ["agreen01", "amorris01", "hmitchell01"], "day": "Thu", "start": "12:30", "end": "14:00", "room": "RoomA-102", "created_at": "15:21 -24/02/2026", "created_by": "hmitchell01"}
+{"class_name": "INFO1111", "participants": ["acooper01", "agreen01", "hmitchell01"], "day": "Tue", "start": "16:00", "end": "17:00", "room": "RoomA-101", "created_at": "15:41 -24/02/2026", "created_by": "hmitchell01"}
+{"class_name": "INFO1111", "participants": ["agreen01", "amorris01", "hmitchell01"], "day": "Thu", "start": "12:30", "end": "13:00", "room": "RoomB-201", "created_at": "15:49 -24/02/2026", "created_by": "hmitchell01"}
+{"class_name": "INFO1111", "participants": ["acooper01", "amorris01"], "day": "Mon", "start": "13:00", "end": "13:30", "room": "RoomC-302", "created_at": "16:32 -24/02/2026", "created_by": "anonymous"}
+{"class_name": "INFO1111", "participants": ["agreen01", "amorris01", "lthompson01"], "day": "Wed", "start": "13:00", "end": "13:30", "room": "RoomA-101", "created_at": "19:07 -26/02/2026", "created_by": "lthompson01"}
+{"class_name": "INFO1111", "participants": ["acooper01", "eturner01", "lthompson01"], "day": "Tue", "start": "16:00", "end": "16:30", "room": "RoomA-102", "created_at": "19:08 -26/02/2026", "created_by": "lthompson01"}

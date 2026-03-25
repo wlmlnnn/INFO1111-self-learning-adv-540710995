@@ -1,0 +1,75 @@
+{
+  "username": "iturner01",
+  "name": "Isla Turner",
+  "classes": [
+    "DATA1001",
+    "MATH1001",
+    "STAT2011"
+  ],
+  "availability": [
+    {
+      "day": "Tue",
+      "start": "10:00",
+      "end": "11:30"
+    },
+    {
+      "day": "Tue",
+      "start": "11:30",
+      "end": "12:30"
+    },
+    {
+      "day": "Tue",
+      "start": "16:30",
+      "end": "17:30"
+    },
+    {
+      "day": "Wed",
+      "start": "09:30",
+      "end": "10:30"
+    },
+    {
+      "day": "Wed",
+      "start": "14:00",
+      "end": "15:30"
+    },
+    {
+      "day": "Wed",
+      "start": "15:30",
+      "end": "16:30"
+    },
+    {
+      "day": "Thu",
+      "start": "10:00",
+      "end": "12:00"
+    },
+    {
+      "day": "Thu",
+      "start": "13:00",
+      "end": "14:00"
+    },
+    {
+      "day": "Thu",
+      "start": "15:30",
+      "end": "16:30"
+    },
+    {
+      "day": "Fri",
+      "start": "09:00",
+      "end": "11:00"
+    },
+    {
+      "day": "Fri",
+      "start": "12:00",
+      "end": "13:30"
+    },
+    {
+      "day": "Fri",
+      "start": "14:30",
+      "end": "15:30"
+    }
+  ],
+  "dob": "01/02/1991",
+  "address": "949 Dingo Rd, Sydney NSW 2985",
+  "created_at": "15:20 - 24/02/2026",
+  "last_login": null
+}

@@ -1,0 +1,71 @@
+{
+  "username": "hmitchell01",
+  "name": "Henry Mitchell",
+  "classes": [
+    "COMP2123",
+    "INFO1911",
+    "MATH1001",
+    "STAT2011"
+  ],
+  "availability": [
+    {
+      "day": "Mon",
+      "start": "15:30",
+      "end": "16:30"
+    },
+    {
+      "day": "Tue",
+      "start": "10:30",
+      "end": "12:00"
+    },
+    {
+      "day": "Tue",
+      "start": "13:00",
+      "end": "15:00"
+    },
+    {
+      "day": "Tue",
+      "start": "16:00",
+      "end": "17:30"
+    },
+    {
+      "day": "Wed",
+      "start": "10:30",
+      "end": "11:30"
+    },
+    {
+      "day": "Wed",
+      "start": "13:30",
+      "end": "14:30"
+    },
+    {
+      "day": "Thu",
+      "start": "09:30",
+      "end": "11:30"
+    },
+    {
+      "day": "Thu",
+      "start": "12:00",
+      "end": "13:30"
+    },
+    {
+      "day": "Thu",
+      "start": "13:30",
+      "end": "15:30"
+    },
+    {
+      "day": "Fri",
+      "start": "10:30",
+      "end": "12:30"
+    },
+    {
+      "day": "Fri",
+      "start": "16:00",
+      "end": "17:30"
+    }
+  ],
+  "dob": "13/10/2010",
+  "address": "576 Dingo Ln, Sydney NSW 2994",
+  "created_at": "15:20 - 24/02/2026",
+  "last_login": "2026-02-24T04:40:54.294833Z"
+}

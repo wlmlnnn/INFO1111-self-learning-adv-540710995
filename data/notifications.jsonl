@@ -1,0 +1,17 @@
+{"to": "agreen01", "message": "You have a new INFO1111 meeting on Thu 12:30-14:00 in RoomA-102.", "created_at": "15:21 -24/02/2026"}
+{"to": "amorris01", "message": "You have a new INFO1111 meeting on Thu 12:30-14:00 in RoomA-102.", "created_at": "15:21 -24/02/2026", "read": true, "id": "amorris01|15:21 -24/02/2026|4052908630"}
+{"to": "hmitchell01", "message": "You have a new INFO1111 meeting on Thu 12:30-14:00 in RoomA-102.", "created_at": "15:21 -24/02/2026", "read": true, "id": "hmitchell01|15:21 -24/02/2026|1577873152"}
+{"id": "f159434d-3e01-4b4f-a994-a111de39b66e", "to": "acooper01", "message": "You have a new INFO1111 meeting on Tue 16:00-17:00 in RoomA-101.", "created_at": "15:41 -24/02/2026", "read": false}
+{"id": "7a5474bb-bcee-411d-9aad-03f3de8eded3", "to": "agreen01", "message": "You have a new INFO1111 meeting on Tue 16:00-17:00 in RoomA-101.", "created_at": "15:41 -24/02/2026", "read": false}
+{"id": "88dbcdc6-23b2-4786-9256-d2a8a88bc17a", "to": "hmitchell01", "message": "You have a new INFO1111 meeting on Tue 16:00-17:00 in RoomA-101.", "created_at": "15:41 -24/02/2026", "read": true}
+{"id": "24375ad2-c453-45fa-9eaf-ab2699ce6946", "to": "agreen01", "message": "You have a new INFO1111 meeting on Thu 12:30-13:00 in RoomB-201.", "created_at": "15:49 -24/02/2026", "read": false}
+{"id": "d71d64c2-97b8-4f23-8352-fae01903f9bf", "to": "amorris01", "message": "You have a new INFO1111 meeting on Thu 12:30-13:00 in RoomB-201.", "created_at": "15:49 -24/02/2026", "read": false}
+{"id": "a158566e-8348-421f-982b-28bd8d3d2dc9", "to": "hmitchell01", "message": "You have a new INFO1111 meeting on Thu 12:30-13:00 in RoomB-201.", "created_at": "15:49 -24/02/2026", "read": true}
+{"id": "f362be82-4dd0-4e08-9b7c-3d81d6d0090d", "to": "acooper01", "message": "You have a new INFO1111 meeting on Mon 13:00-13:30 in RoomC-302.", "created_at": "16:32 -24/02/2026", "read": false}
+{"id": "09475672-1fa0-43a8-abda-a48626037171", "to": "amorris01", "message": "You have a new INFO1111 meeting on Mon 13:00-13:30 in RoomC-302.", "created_at": "16:32 -24/02/2026", "read": false}
+{"id": "e05d98f1-17cf-422c-8e2b-dc742bac8fdd", "to": "agreen01", "message": "You have a new INFO1111 meeting on Wed 13:00-13:30 in RoomA-101.", "created_at": "19:07 -26/02/2026", "read": false}
+{"id": "91a56db9-3841-42f7-a902-e0f12268b9b8", "to": "amorris01", "message": "You have a new INFO1111 meeting on Wed 13:00-13:30 in RoomA-101.", "created_at": "19:07 -26/02/2026", "read": false}
+{"id": "e6105bd2-91b0-4536-b044-6b8436fa15cc", "to": "lthompson01", "message": "You have a new INFO1111 meeting on Wed 13:00-13:30 in RoomA-101.", "created_at": "19:07 -26/02/2026", "read": false}
+{"id": "923dde67-d917-489a-b46e-7e15270cefad", "to": "acooper01", "message": "You have a new INFO1111 meeting on Tue 16:00-16:30 in RoomA-102.", "created_at": "19:08 -26/02/2026", "read": false}
+{"id": "f0fb43e2-b783-4607-abeb-ea703ec16700", "to": "eturner01", "message": "You have a new INFO1111 meeting on Tue 16:00-16:30 in RoomA-102.", "created_at": "19:08 -26/02/2026", "read": false}
+{"id": "d58eb3f0-2d42-40cc-bd16-e9da53ebe95b", "to": "lthompson01", "message": "You have a new INFO1111 meeting on Tue 16:00-16:30 in RoomA-102.", "created_at": "19:08 -26/02/2026", "read": false}

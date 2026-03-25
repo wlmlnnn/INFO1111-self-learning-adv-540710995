@@ -1,0 +1,65 @@
+{
+  "username": "lthompson01",
+  "name": "Leo Thompson",
+  "classes": [
+    "COMP2123",
+    "DATA1001",
+    "STAT2011"
+  ],
+  "availability": [
+    {
+      "day": "Mon",
+      "start": "09:00",
+      "end": "10:00"
+    },
+    {
+      "day": "Mon",
+      "start": "10:30",
+      "end": "12:30"
+    },
+    {
+      "day": "Mon",
+      "start": "14:30",
+      "end": "15:30"
+    },
+    {
+      "day": "Tue",
+      "start": "09:30",
+      "end": "10:30"
+    },
+    {
+      "day": "Tue",
+      "start": "15:30",
+      "end": "17:00"
+    },
+    {
+      "day": "Wed",
+      "start": "09:00",
+      "end": "10:00"
+    },
+    {
+      "day": "Wed",
+      "start": "11:30",
+      "end": "13:30"
+    },
+    {
+      "day": "Wed",
+      "start": "13:30",
+      "end": "15:00"
+    },
+    {
+      "day": "Fri",
+      "start": "12:00",
+      "end": "13:30"
+    },
+    {
+      "day": "Fri",
+      "start": "14:30",
+      "end": "15:30"
+    }
+  ],
+  "dob": "20/03/2008",
+  "address": "510 Main Rd, Sydney NSW 2530",
+  "created_at": "15:20 - 24/02/2026",
+  "last_login": "2026-02-26T08:06:57.870880Z"
+}

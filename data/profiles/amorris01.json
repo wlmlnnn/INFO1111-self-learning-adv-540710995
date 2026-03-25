@@ -1,0 +1,76 @@
+{
+  "username": "amorris01",
+  "name": "Archie Morris",
+  "classes": [
+    "COMP2123",
+    "INFO1111",
+    "MATH1001",
+    "STAT2011"
+  ],
+  "availability": [
+    {
+      "day": "Mon",
+      "start": "12:30",
+      "end": "14:30"
+    },
+    {
+      "day": "Tue",
+      "start": "09:00",
+      "end": "10:30"
+    },
+    {
+      "day": "Tue",
+      "start": "14:00",
+      "end": "15:00"
+    },
+    {
+      "day": "Tue",
+      "start": "15:00",
+      "end": "16:00"
+    },
+    {
+      "day": "Wed",
+      "start": "11:30",
+      "end": "12:30"
+    },
+    {
+      "day": "Wed",
+      "start": "13:00",
+      "end": "15:00"
+    },
+    {
+      "day": "Wed",
+      "start": "15:00",
+      "end": "16:00"
+    },
+    {
+      "day": "Thu",
+      "start": "09:00",
+      "end": "10:30"
+    },
+    {
+      "day": "Thu",
+      "start": "12:30",
+      "end": "14:00"
+    },
+    {
+      "day": "Fri",
+      "start": "11:00",
+      "end": "12:00"
+    },
+    {
+      "day": "Fri",
+      "start": "14:00",
+      "end": "15:30"
+    },
+    {
+      "day": "Fri",
+      "start": "16:00",
+      "end": "17:00"
+    }
+  ],
+  "dob": "26/02/1998",
+  "address": "851 Dingo St, Sydney NSW 2980",
+  "created_at": "15:20 - 24/02/2026",
+  "last_login": "2026-02-24T04:21:47.800014Z"
+}

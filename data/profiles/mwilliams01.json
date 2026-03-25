@@ -1,0 +1,71 @@
+{
+  "username": "mwilliams01",
+  "name": "Mia Williams",
+  "classes": [
+    "DATA1001",
+    "INFO1111",
+    "MATH1001",
+    "STAT2011"
+  ],
+  "availability": [
+    {
+      "day": "Mon",
+      "start": "09:30",
+      "end": "11:00"
+    },
+    {
+      "day": "Tue",
+      "start": "13:00",
+      "end": "14:30"
+    },
+    {
+      "day": "Tue",
+      "start": "15:00",
+      "end": "16:30"
+    },
+    {
+      "day": "Wed",
+      "start": "11:00",
+      "end": "13:00"
+    },
+    {
+      "day": "Wed",
+      "start": "13:30",
+      "end": "14:30"
+    },
+    {
+      "day": "Wed",
+      "start": "14:30",
+      "end": "15:30"
+    },
+    {
+      "day": "Thu",
+      "start": "12:30",
+      "end": "13:30"
+    },
+    {
+      "day": "Thu",
+      "start": "15:00",
+      "end": "16:30"
+    },
+    {
+      "day": "Fri",
+      "start": "09:30",
+      "end": "11:00"
+    },
+    {
+      "day": "Fri",
+      "start": "11:00",
+      "end": "12:00"
+    },
+    {
+      "day": "Fri",
+      "start": "13:00",
+      "end": "15:00"
+    }
+  ],
+  "dob": "17/06/1994",
+  "address": "112 Kookaburra Ln, Sydney NSW 2883",
+  "created_at": "15:20 - 24/02/2026",
+  "last_login": null
+}
