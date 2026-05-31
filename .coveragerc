@@ -1,0 +1,6 @@
+[run]
+source = app
+omit = tests/*
+
+[report]
+show_missing = True
